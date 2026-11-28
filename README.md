@@ -1,3 +1,14 @@
+<div align="center">
+
+<a href="https://ratlabs.tech"><img src="https://raw.githubusercontent.com/labrat-0/ratlabs-mesh/main/.github/ratlabs-banner.svg" alt="RatLabs · RatLabs Mesh" width="100%"></a>
+
+![rust](https://img.shields.io/badge/rust-studio-39d353?style=for-the-badge&labelColor=000000&color=0b130c&logo=rust&logoColor=39d353)
+![mcp](https://img.shields.io/badge/mcp-server-39d353?style=for-the-badge&labelColor=000000&color=0b130c)
+![license](https://img.shields.io/badge/license-MIT-39d353?style=for-the-badge&labelColor=000000&color=0b130c)
+[![ratlabs](https://img.shields.io/badge/ratlabs-lab-39d353?style=for-the-badge&labelColor=000000&color=0b130c)](https://ratlabs.tech)
+
+</div>
+
 <p align="center"><img src="assets/icon-128.png" width="96" alt="RatLabs Mesh icon"></p>
 
 <h1 align="center">RatLabs Mesh</h1>
@@ -356,3 +367,13 @@ Models you make with RatLabs Mesh are yours. The local engine uses Tencent's Hun
 South Korea**. Animations are CC0 (Quaternius). Market assets keep their own licences, saved with each download.
 
 <p align="center"><sub>Built by <b>RatLabs</b> · <a href="https://ratlabs.tech">ratlabs.tech</a></sub></p>
+
+---
+
+<div align="center">
+
+<a href="https://github.com/labrat-0"><img src="https://raw.githubusercontent.com/labrat-0/ratlabs-mesh/main/.github/ratlabs-footer.svg" alt="The universe loves to change the things which are, and to make new things like them. Marcus Aurelius" width="100%"></a>
+
+<sub>Built by <a href="https://github.com/labrat-0">Mick Donahue</a> at <a href="https://ratlabs.tech">RatLabs</a> · <a href="https://mickdonahue.io">write-ups</a></sub>
+
+</div>
